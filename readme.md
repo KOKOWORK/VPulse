@@ -13,18 +13,31 @@
 ### 文件结构 structure
 
 ```plain
---root
-  --try_first.py      ;当前版本所有受支持功能的demo
-  --src               ;放分模块代码的地方
-    --__init__.py     ;常量都放在这里面
-    --font.py         ;负责在窗口上绘制字体的模块
-    --img.py          ;负责加载图片的模块
-    --obj.py          ;负责加载物体的模块
-  --Assert            ;放素材的地方
-    --font            ;字体
-    --pic             ;图片
-    --sound           ;音频
-  --readme.md         ;公告栏
+.
+├── Assert  # 集中存放项目各类资源文件
+│   ├── font  # 存放字体文件用于界面显示
+│   └── pic  # 包含多种格式图片资源
+│       ├── Arrow.cur  # 用作鼠标光标图像
+│       ├── L01.gif  # 特定功能的图片资源
+│       ├── mainbg.jpg  # 作为主界面背景图
+│       ├── test_tian01  # 特定用途的图片集合
+│       │   ├── 0.jpg  # 测试相关的图片示例
+│       │   └── 1.jpg
+│       ├── test_yue01  # 另一组特定用途图片
+│       │   ├── 0.jpg
+│       │   └── 1.jpg
+│       ├── Y12.gif  # 特定功能的图片资源
+├── LICENSE  # 规定项目的版权使用条款
+├── readme.md  # 介绍项目的基本情况说明
+├── src  # 保存项目的源代码文件
+│   ├── font.py  # 处理字体相关操作逻辑
+│   ├── img.py  # 负责图片相关功能实现
+│   ├── __init__.py  # 进行包的初始化工作
+│   ├── obj.py  # 实现对象相关操作功能
+│   └── __pycache__  # 存放 Python 缓存文件
+│       ├── font.cpython-312.pyc  # 缓存文件示例
+│       └── img.cpython-312.pyc
+└── try_first.py  # 展示已有功能的示例代码
 ```
 
 
